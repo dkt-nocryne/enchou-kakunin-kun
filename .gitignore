@@ -1,0 +1,35 @@
+# --- Android / Gradle ---
+.gradle/
+build/
+*.iml
+.externalNativeBuild/
+.cxx/
+captures/
+
+# --- Local config (IMPORTANT: NEVER UNCOMMENT THIS) ---
+local.properties
+
+# --- Secrets / Keystores ---
+*.jks
+*.keystore
+google-services.json
+
+# --- IDE (Android Studio / IntelliJ / VS Code) ---
+.idea/
+.vscode/
+*.iws
+.DS_Store
+
+# --- Heap dump files ---
+*.hprof
+
+# --- Gradle がプロジェクト内に作るキャッシュ類（wrapper 以外） ---
+gradle/*
+!gradle/libs.versions.toml
+!gradle/wrapper/
+gradle/wrapper/dists/
+
+# --- ビルド成果物 ---
+app/release/
+*.apk
+*.aab
